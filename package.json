@@ -1,0 +1,27 @@
+{
+  "name": "223156834_gradedlab6",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ayabongafatane/223156834_GradedLab6.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ayabongafatane/223156834_GradedLab6/issues"
+  },
+  "homepage": "https://github.com/Ayabongafatane/223156834_GradedLab6#readme",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "express": "^5.2.1",
+    "fs": "^0.0.1-security"
+  }
+}
